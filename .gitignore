@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# WorkBuddy
+.workbuddy/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node
+node_modules/
+npm-debug.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
